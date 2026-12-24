@@ -1,3 +1,6 @@
+## Description
+
+
 
 ## Architecture
 
@@ -47,13 +50,13 @@ cargo test
 
 3. **Download a torrent (output folder `./downloads`):**
 ```bash
-cargo run --release -- ./archive.torrent ./downloads
+cargo run --release -- ./<FILENAME>.torrent ./downloads
 
 ```
 
 
 4. **Download with verbose tracker and peer diagnostics:**
 ```bash
-cargo run --release -- --verbose ./archive.torrent ./downloads
+cargo run --release -- --verbose ./<FILENAME>.torrent ./downloads
 
 ```
